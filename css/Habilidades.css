@@ -1,0 +1,91 @@
+body{
+    width: auto;
+    margin: 0px;
+    background-color: #6EACDA;
+}
+header{ /*Menu*/
+    display: flex ;
+    background-color: #03346E;
+    height: 80px;
+    align-items: center;
+    position:sticky;
+    top: 0;
+    justify-content: center;
+    
+}
+a{      /*Enlaces internos*/
+    text-decoration: none;
+    color: #021526;
+    text-align: center;
+    font-size: 25px;
+    padding: 20px;    
+    flex-direction: row;
+}
+a:hover{
+    color: #E2E2B6;
+}
+div:first-child{
+    font-size: 20px;
+    padding: 30px;
+}
+div:nth-of-type(2){
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+table{
+    width: 80%;
+    height: 100%;
+    text-align: center;
+}
+tr{
+    height: 60px;
+}
+tr:nth-of-type(odd){
+    background-color: #daa003;
+}
+tr:nth-of-type(even){
+    background-color: #E2E2B6;
+}
+.habilidades{ /*Cajas habilidades global*/
+    display: flex;
+    gap: 15px;
+
+    font-size:20px;
+    box-sizing: border-box;
+    justify-content: center;
+    margin-bottom: 10%;
+    padding: 30px;
+    align-items: center;
+}
+.habilidad{ /*Cajas habilidades individual*/
+    background-color: #021526;
+    color: white;
+    border-radius: 10px;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    height: 50%;
+}
+
+.RRSS img{ /*Imagenes parte de abajo*/
+    width: auto;
+    height: 60px;
+}
+.RRSS{
+    background-color: #03346E;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0px;
+}
+section{  /*Derechos*/
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #03346E;
+}

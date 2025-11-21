@@ -1,0 +1,124 @@
+body{
+    width: auto;
+    margin: 0px;
+    background-color: #6EACDA;
+}
+header{ /*Menu*/
+    display: flex ;
+    background-color: #03346E;
+    height: 80px;
+    align-items: center;
+    justify-content: center;
+}
+.nav a{/*Enlaces internos*/
+    text-decoration: none;
+    color: #021526;
+    text-align: center;
+    font-size: 25px;
+    padding: 20px;    
+}
+a:hover{
+    color: #E2E2B6;
+}
+div:first-child { /*Texto*/
+    height:auto;
+    font-size: 20px;
+    color: #021526;
+    padding: 20px;
+}
+div:first-child a{
+    color: #021526;
+}
+.FFRS{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+.FFRSmk3{ /*Ford Focus */
+    display: flex;
+    justify-content: center;
+    margin-right: 0px;
+    text-align: center;
+    font-size: 20px;
+}
+.FFRSmk3 aside{
+    padding-top: 100px;
+    background-color: #03346E;
+}
+
+.FFRSmk3 img{ /* Ford Focus Imagenes*/
+    height: 400px;
+    width: auto;
+    padding: 32px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.FFRS{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    width: auto;
+}
+div:nth-of-type(4){
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+div:nth-of-type(5){ /*R1 */
+    display: flex;
+    justify-content: center;
+    margin-right: 0px;
+    text-align: center;
+    font-size: 20px;
+}
+div:nth-of-type(5) aside{ /* R1 ficha tecnica*/
+    padding-top: 100px;
+    background-color: #03346E;
+}
+
+.YZF_R1 img{ /*R1 Imagenes */
+    height: 400px;
+    width: auto;
+    padding: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.F1{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+.F1Img img{ /*F1 Imagenes */
+    height: 400px;
+    width: auto;
+    padding: 50px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+button{
+    background-color:#03346E;
+    border-radius: 5px;
+    height: 40px;
+    width: 80px;
+}
+.RRSS img{ /*Imagenes parte de abajo*/
+    width: auto;
+    height: 60px;
+    margin-left: 20px;
+}
+.RRSS{
+    background-color: #03346E;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0px;
+}
+.boton{
+    margin-right: auto; /*Para separar los iconos*/
+}
+section{
+    font-size: 20px;
+    margin-right: 25%;
+    color: black;
+}

@@ -1,0 +1,52 @@
+body{
+    margin: 0px;
+    background-color: #03346E;
+}
+header{ /*Menu*/
+    display: flex ;
+    background-color: #03346E;
+    height: 80px;
+    align-items: center;
+    position:sticky;
+    top: 0;
+    justify-content: center;
+}
+header nav a{  /*Enlaces internos*/
+    text-decoration: none;
+    color: #6EACDA;
+    text-align: center;
+    font-size: 25px;
+    padding: 20px;    
+}
+a:hover{
+    color: #E2E2B6;
+}
+.portada{
+    color: #F5D87A;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(../Imagenes/Fondov2.jpg);   /*Imagenes fondo*/
+    background-size: cover ;
+    background-repeat: no-repeat;
+    height: 900px;
+}
+.RRSS img{ /*Imagenes parte de abajo*/
+    width: auto;
+    height: 60px;
+}
+.RRSS{
+    background-color: #03346E;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0px;
+}
+p{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
